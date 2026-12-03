@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "functions": {
+    "api/**/*.ts": {
+      "runtime": "@vercel/node@5.8.17",
+      "includeFiles": "packages/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/admin", "destination": "/api/admin/index" },
+    { "source": "/admin/data", "destination": "/api/admin/data" },
+    { "source": "/admin/railway", "destination": "/api/admin/railway" },
+    { "source": "/descarga/instalador", "destination": "/api/descarga?ruta=instalador" },
+    { "source": "/descarga", "destination": "/api/descarga" },
+    { "source": "/auditor", "destination": "/api/auditor/trigger" },
+    { "source": "/auditor/chat", "destination": "/api/auditor/chat" },
+    { "source": "/auditor/:job_id", "destination": "/api/auditor/:job_id" },
+    { "source": "/stripe/webhook", "destination": "/api/stripe/webhook" },
+    { "source": "/checkout", "destination": "/api/checkout" },
+    { "source": "/trial/registro", "destination": "/api/trial/registro" },
+    { "source": "/trial/verificar", "destination": "/api/trial/verificar" },
+    { "source": "/dbchat", "destination": "/api/dbchat" },
+    { "source": "/pos-ia/cancelar", "destination": "/api/pos-ia/cancelar" }
+  ]
+}

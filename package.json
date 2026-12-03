@@ -1,0 +1,27 @@
+{
+  "name": "nexus-suscripcion-ia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^17.4.2",
+    "postgres": "^3.4.5",
+    "stripe": "^22.3.0",
+    "tar-stream": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.0",
+    "@types/tar-stream": "^3.1.4",
+    "@vercel/node": "^5.1.8",
+    "better-sqlite3": "^12.11.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}
